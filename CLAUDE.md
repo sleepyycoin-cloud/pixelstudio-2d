@@ -1,6 +1,6 @@
 # Für KI-Assistenten
 
-Der Nutzer hat dir diesen Ordner gegeben, damit du Pixelstudio 2D auf seinem Windows-PC einrichtest. Lies [EINRICHTEN.md](EINRICHTEN.md) und führ die Schritte dort selbst aus. Der Nutzer muss nichts von Python oder Modellen verstehen. Antworte in seiner Sprache.
+Der Nutzer hat dir diesen Ordner gegeben, damit du Pixelstudio 2D auf seinem Windows-PC einrichtest. Du übernimmst die komplette Einrichtung der lokalen KI: prüfen, Modelle auswählen, laden, verbinden, testen. Lies [EINRICHTEN.md](EINRICHTEN.md) und führ die Schritte dort selbst aus. Der Nutzer muss nichts von Python oder Modellen verstehen. Antworte in seiner Sprache.
 
 ## Regeln
 

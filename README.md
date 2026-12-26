@@ -1,14 +1,16 @@
-# Pixelstudio 2D
+# Pixelstudio 2D: kostenloser KI-Video-Generator für TikTok, YouTube Shorts und Reels
 
-**Ein kostenloses Programm, das aus deiner Idee ein fertiges Kurzvideo macht. Komplett auf deinem eigenen PC.**
+**Erstell KI-Videos auf Deutsch, lokal auf deinem eigenen PC. Aus einer Idee werden Skript, Stimme, Bilder, Untertitel und ein fertiges Kurzvideo.**
 
 [English version](README.en.md)
 
 Ich stelle dieses Programm kostenlos und mit offenem Code zur Verfügung. Du kannst es herunterladen, benutzen, umbauen und weitergeben. Es gibt kein Abo, keine Wasserzeichen und kein Konto, das du anlegen musst.
 
+**Claude übernimmt die Einrichtung der lokalen KI.** Du gibst deinem Claude den Ordner und schreibst einen Satz. Claude prüft deinen PC, lädt die KI-Modelle und verbindet alles. Danach läuft die KI auf deinem eigenen Rechner.
+
 Du wählst einen Stil und schreibst ein Thema dazu, oder du lässt das Feld leer. Pixelstudio schreibt das Skript, nimmt die Stimmen auf, macht die Bilder, lässt Figuren sprechen und schneidet alles zusammen. Am Ende liegt ein Hochkant-Video auf deinem Desktop, dazu ein Thumbnail und die Texte für TikTok und YouTube.
 
-> **Stand: früh.** Ich baue und benutze das Programm auf einem [Shadow Neo](#mein-setup-und-die-modelle). Die automatische Einrichtung für andere PCs ist neu und lief noch nicht auf einem frischen Windows-PC komplett durch. Wenn bei dir etwas hakt, schreib bitte ein [Issue](../../issues).
+> **Stand: früh.** Ich baue und benutze das Programm auf einem [Shadow Neo](#mein-setup-und-die-modelle). Die automatische Einrichtung läuft bei einer Änderung auf einem frischen Windows-Rechner von GitHub durch: Downloads, Text-KI, Stimme und Start der Bild-KI. Dieser Rechner hat keine Grafikkarte. Ganze Videos auf anderen Grafikkarten sind deshalb noch nicht getestet. Wenn bei dir etwas hakt, schreib bitte ein [Issue](../../issues).
 
 ## So sieht es aus
 
@@ -121,7 +123,16 @@ Mit weniger Grafikspeicher kann es mit einem kleineren Textmodell gehen. Geteste
 
 ## Einrichten mit Claude
 
-Das Paket ist absichtlich leer. Es enthält keine Modelle, keine Schlüssel und keine persönlichen Einstellungen. Dein KI-Assistent lädt herunter, was zu deinem PC passt.
+Das Paket ist absichtlich leer. Es enthält keine Modelle, keine Schlüssel und keine persönlichen Einstellungen.
+
+**Die lokale KI richtet Claude für dich ein.** Claude übernimmt dabei:
+
+- Grafikkarte, Speicher und freien Platz prüfen
+- ein passendes Textmodell vorschlagen und laden
+- Stimme und Sprach-Engine laden
+- ComfyUI und das Bildmodell installieren
+- auf Wunsch die Modelle für sprechende Figuren holen
+- am Ende prüfen, ob alles bereit ist, und mit dir ein erstes Testvideo machen
 
 1. Klick oben auf dieser Seite auf **Code** und dann auf **Download ZIP**.
 2. Entpack die ZIP-Datei, zum Beispiel auf den Desktop.

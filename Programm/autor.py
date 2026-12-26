@@ -42,19 +42,10 @@ def schema(p):
 def feste(p):
     return [dict(rolle='ABCD'[i],name=f['name'],aussehen=f['aussehen'],stimme=f.get('stimme',''),art=f.get('art',''),**({'weiblich':f['weiblich']} if 'weiblich' in f else {})) for i,f in enumerate(STILE[p['stil']].get('figuren',[]))]
 BOGEN={
-    'ps2':'Steig mit der peinlichen Entdeckung ein. Jede Ausrede macht das Problem größer. Trockene Pointe aus dem ersten Detail, dann sofort Schluss. Keine Beziehungsszene.',
     'frucht':'Zeig den Verrat an einem konkreten Gegenstand. Die Fruchtsorte darf den Beweis liefern. Eine Ausrede scheitert, der Beweis bekommt am Schluss eine zweite Bedeutung.',
     'real':'Mitten im Konflikt anfangen. Zwei Erwachsene wollen Gegensätzliches. Eine Entdeckung erzwingt am Ende eine Entscheidung. Keine aufgesetzte Moral.',
     'erklaer':'Zeig zuerst etwas Alltägliches, das falsch wirkt. Erkläre die Ursache an genau diesem Beispiel. Löse den Widerspruch am Schluss in einem Satz auf.',
-    'zackd':'Erst die sichtbare Wirkung, dann hinein zum verborgenen Auslöser. Zeig jeden Schritt der Ursache und kehre zur Wirkung zurück.',
-    'anatomie':'Beginne mit einer konkreten Bewegung. Zeig am Körper, was sich dabei ändert. Löse das Versprechen des Titels ein, ohne erfundene Trainingserfolge.',
-    'legende':'Beginne mit dem rätselhaften Fund. Jedes Detail erklärt ein Stück seiner Funktion. Trenne Beleg und Legende auch bei der Auflösung.',
-    'blender':'Zeig das Problem am Gegenstand, dann einen Versuch und seine sichtbare Folge. Kennzeichne Überlieferungen, erfinde keine historischen Details.',
-    'story':'Starte bei einer riskanten Entscheidung. Zeig den Preis dafür. Ein früher Hinweis verändert am Ende die Bedeutung der Entscheidung.',
     'strich':'Du steckst sofort in Gefahr. Dein erster Ausweg hat einen Haken. Ein schon gezeigtes Detail ermöglicht die überraschende Lösung.',
-    'grusel':'Nenne die unheimliche Regel direkt. Erst ein kleines Warnzeichen, dann die Konsequenz. Das letzte Bild erklärt die Regel, ohne den Schrecken auszubuchstabieren.',
-    'blocky':'Zeig die absurde Regel sofort in Aktion. Ein Vorteil kippt in ein Problem. Die letzte Konsequenz folgt zwingend aus derselben Regel.',
-    'nostalgie':'Ohne Worte. Ein vertrautes Detail fällt sofort ins Auge. Zeig eine kleine Veränderung und am Ende dasselbe Detail mit anderer Bedeutung. Kein Text und keine Sprecher.'
 }
 def aktionen_fuer(stil):
     return AKTIONEN+['tanzt'] if stil=='blocky' else AKTIONEN
@@ -73,21 +64,14 @@ def pruefe_blockregie(szenen):
         raise RegieFehler('Die Figuren wiederholen ständig dieselbe Bewegung. Plane Handlung, Gegenreaktion und Schluss mit verschiedenen Aktionen.')
 # Der Bildauftrag wird separat erzeugt, auch bei vorgegebenem Sprechertext.
 TAKT={
-    'ps2':'Höflicher Anlauf, dann die Spitze am Satzende. Das Gegenüber antwortet trocken und nimmt sie wörtlich.',
     'frucht':'Steig mit einer emotionalen Reaktion ein. Lass die Gegenrede sofort den Einsatz erhöhen. Bleib beim selben Streitpunkt bis zur Konsequenz.',
     'strich':'Wähle einen Einstieg passend zur Gefahr. Bei einem Verbot folgt der verstörende Grund erst im nächsten Satz. Im Alltag kippt ein vertrautes Detail ins Unheimliche.',
-    'blocky':'Trenne Regel und Bedeutung. Erst sieht man das Signal, dann erfährt man, was es verrät.',
-    'grusel':'Nach der Regel folgt ein beobachtbarer Beweis, der mich persönlich betrifft.',
     'erklaer':'Mach die Frage an einem konkreten Beispiel fest. Rechne oder spiele genau dieses Beispiel bis zur Antwort durch.',
 }
 BILDREGIE={
-    'ps2':'Der Sprecher verrät sich durch eine kleine Handbewegung oder einen Seitenblick zum Beweis.',
     'frucht':'Zeige den Auslöser des Streits beim Sprecher. Halte die Fruchtart pro Rolle konstant. Verändere Mimik und Griff passend zur Eskalation.',
     'strich':'Zeige das Warnzeichen schon im Hintergrund, bevor die Figur es bemerkt. Gleicher Blickwinkel beim zweiten Blick, nur das Warnzeichen hat sich verändert.',
-    'blocky':'Wiederhole dieselbe requisite beim ersten Signal und seiner Konsequenz.',
-    'grusel':'Das Signal hat bei gleicher Bedeutung immer dieselbe Farbe und Form.',
     'erklaer':'Ein Hauptmotiv auf freier Fläche. Zeige den Unterschied am selben Motiv mit nur einer sichtbaren Änderung.',
-    'zackd':'Bei Maschinen vom ganzen Gerät zum Schnittbild. Behalte die Orientierung bei und zeige pro Schritt das jeweils aktive Teil.',
 }
 
 def dramaturgie(p):

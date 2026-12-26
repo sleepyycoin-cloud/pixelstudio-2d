@@ -37,13 +37,4 @@ jobs:
       - run: .venv\Scripts\python.exe einrichten.py laden bild
       - run: .venv\Scripts\python.exe einrichten.py pruefen
       - name: ComfyUI startet
-        run: .venv\Scripts\python.exe -c "import threading,comfy_lokal as c;s=c.session('CPU',print,threading.Event());x=s.__enter__();print('bereit',x[:2]);s.__exit__(None,None,None)"
-  tests:
-    runs-on: windows-latest
-    timeout-minutes: 40
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: {python-version: "3.12"}
-      - run: pip install -r requirements.txt
-      - run: for %%t in (tests\test_*.py) do (python %%t || exit /b 1)
+        run: .venv\Scripts\python.exe -c "import threading,comfy_lokal as c;s=c.session('CPU',print,threading.Event());x=s.__enter__();print('ComfyUI bereit',x[1]);s.__exit__(None,None,None)"

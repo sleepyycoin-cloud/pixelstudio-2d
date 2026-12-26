@@ -1,10 +1,10 @@
-# Pixelstudio 2D
+# Pixelstudio 2D: free local AI video generator for TikTok, YouTube Shorts and Reels
 
 Turn an idea into a finished vertical video on your own PC. Pixelstudio writes the script, records the voices, draws the images, makes characters talk, and adds music, subtitles, a thumbnail and post texts. No cloud service, no subscription, no editing skills.
 
 **[Deutsche Anleitung](README.md)** · The interface, code comments and videos are in German.
 
-> **Status: early.** Built and used on a [Shadow Neo](#my-setup-and-the-models) cloud PC. The automatic setup for other PCs is new. Its logic is tested, but it hasn't yet been run from start to finish on a fresh Windows PC. Reports are very welcome.
+> **Status: early.** Built and used on a [Shadow Neo](#my-setup-and-the-models) cloud PC. The automatic setup is tested on a fresh Windows machine by GitHub Actions: downloads, text model, voice, and starting the image engine. That machine has no graphics card, so full videos on other cards are still untested. Reports are very welcome.
 
 ![Thumbnail and three scenes from a reality drama](bilder/realitaets-drama.jpg)
 ![Thumbnail and three scenes from a fruit drama](bilder/frucht-drama.jpg)
@@ -40,7 +40,7 @@ The scripts for the fruit drama and the explainer shown above were written by an
 
 ## Setup with an AI assistant
 
-The package is blank. It contains no models, no keys and no personal settings.
+**Claude sets up the local AI for you.** It checks your PC, downloads the models and engines, connects everything and confirms that it's ready. The package itself is blank: no models, no keys, no personal settings.
 
 1. Download this repository as a ZIP and unpack it.
 2. Open the folder in an assistant that can run commands on your PC, such as Claude Code.
