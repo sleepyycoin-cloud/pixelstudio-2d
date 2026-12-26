@@ -8,12 +8,42 @@ Ich stelle dieses Programm kostenlos und mit offenem Code zur Verfügung. Du kan
 
 Du wählst einen Stil und schreibst ein Thema dazu, oder du lässt das Feld leer. Pixelstudio schreibt das Skript, nimmt die Stimmen auf, macht die Bilder, lässt Figuren sprechen und schneidet alles zusammen. Am Ende liegt ein Hochkant-Video auf deinem Desktop, dazu ein Thumbnail und die Texte für TikTok und YouTube.
 
-> **Stand: früh.** Ich habe das Programm auf einem Windows-PC mit 16-GB-Grafikkarte von NVIDIA gebaut und benutzt. Die automatische Einrichtung für andere PCs ist neu und lief noch nicht auf einem frischen Windows-PC komplett durch. Wenn bei dir etwas hakt, schreib bitte ein [Issue](../../issues).
+> **Stand: früh.** Ich baue und benutze das Programm auf einem [Shadow Neo](#mein-setup-und-die-modelle). Die automatische Einrichtung für andere PCs ist neu und lief noch nicht auf einem frischen Windows-PC komplett durch. Wenn bei dir etwas hakt, schreib bitte ein [Issue](../../issues).
+
+## So sieht es aus
+
+Alle Bilder stammen aus fertigen Videos, die Pixelstudio gemacht hat. Links ist jeweils das Thumbnail. Die Personen sind von der KI erfunden.
+
+**Realitäts-Drama:** „Die perfekte Lüge fällt in der Küche“
+
+![Thumbnail und drei Szenen aus dem Realitäts-Drama: ein Paar streitet in der Küche](bilder/realitaets-drama.jpg)
+
+**Frucht-Drama:** „Neunzehn Euro“
+
+![Thumbnail und drei Szenen aus dem Frucht-Drama: eine Ananas und ein Pfirsich in der Bank](bilder/frucht-drama.jpg)
+
+**Strichmännchen:** „Der Fahrer im letzten Bus hat ein dunkles Geheimnis“
+
+![Thumbnail und drei Szenen aus dem Strichmännchen-Thriller in einem Nachtbus](bilder/strichmaennchen.jpg)
+
+**Erklärvideo:** „Warum Brot im Kühlschrank schneller hart wird“
+
+![Thumbnail und drei Szenen aus dem Erklärvideo über Brot im Kühlschrank](bilder/erklaervideo.jpg)
+
+**Die Oberfläche:** Hier wählst du den Stil.
+
+![Startseite von Pixelstudio mit Themenfeld und vier Stilen](bilder/oberflaeche-start.png)
+
+Danach siehst du jede Szene und kannst Text und Bild ändern.
+
+![Szenenansicht mit Bildern, Sätzen und fertigem Video](bilder/oberflaeche-szenen.jpg)
 
 ## Inhalt
 
+- [So sieht es aus](#so-sieht-es-aus)
 - [Warum ich das mache](#warum-ich-das-mache)
 - [Was das Programm kann](#was-das-programm-kann)
+- [Mein Setup und die Modelle](#mein-setup-und-die-modelle)
 - [Was du brauchst](#was-du-brauchst)
 - [Einrichten mit Claude](#einrichten-mit-claude)
 - [Dein erstes Video](#dein-erstes-video)
@@ -39,7 +69,7 @@ Mein Ziel ist ein einziger Knopf: Stil wählen und ein Video bekommen, das du ge
 |---|---|
 | Skript | Einstieg, Handlung und Schluss, passend zum Stil |
 | Stimmen | sechs deutsche Stimmen, jede Rolle behält ihre eigene |
-| Bilder | ein Bild pro Szene, mit gleichbleibenden Figuren |
+| Bilder | ein Bild pro Szene, mit FLUX auch mit gleichbleibenden Figuren |
 | Bewegung | in den Dramen sprechen die Figuren, sonst fährt die Kamera durchs Bild |
 | Ton | Musik und Geräusche, automatisch gemischt |
 | Schnitt | Untertitel, Übergänge und ein Follow-Knopf am Ende |
@@ -52,11 +82,32 @@ Mein Ziel ist ein einziger Knopf: Stil wählen und ein Video bekommen, das du ge
 - **Frucht-Drama:** eine Seifenoper mit Fruchtfiguren. Beispiel: „Der zweite Teller in der Spüle“
 - **Realitäts-Drama:** zwei Menschen, ein Geheimnis, eine Wendung. Beispiel: „Wer schläft da, Ben?“
 
+## Mein Setup und die Modelle
+
+Ich mache das alles auf einem **Shadow Neo**. Das ist ein gemieteter Windows-PC in der Cloud, den ich von jedem Gerät aus steuern kann. Er hat eine NVIDIA RTX 2000 Ada mit 16 GB Grafikspeicher und 16 GB Arbeitsspeicher. Für KI-Videos ist das eher die untere Grenze.
+
+**Mit einem besseren Setup bekommst du bessere Ergebnisse.** Mehr Grafikspeicher heißt: Du kannst größere Modelle nehmen, zum Beispiel ein stärkeres Textmodell für bessere Geschichten. Außerdem geht alles schneller, weil weniger ausgelagert werden muss.
+
+Diese Modelle benutze ich:
+
+| Aufgabe | Modell | Kommt bei der Einrichtung mit? |
+|---|---|---|
+| Skripte | Gemma 4 12B (Q8) | du wählst selbst ein Textmodell |
+| Stimmen | Qwen3-TTS 1.7B VoiceDesign (Q8) | ja |
+| Bilder | FLUX.2 Klein 4B (Q8) | nein, siehe unten |
+| Bilder, Reserve | SDXL Lightning, 4 Schritte | ja |
+| Sprechende Figuren | Kandinsky 6.0 Lite | auf Wunsch |
+| Bewegung ohne Sprache | Wan 2.2 TI2V 5B (Q6) | nein, siehe unten |
+
+Die Skripte der Beispiele „Neunzehn Euro“ und „Brot im Kühlschrank“ stammen noch von einem früheren Textmodell.
+
+**Wichtig für den Vergleich:** Die Bilder oben sind mit FLUX.2 Klein entstanden. Die automatische Einrichtung lädt bisher nur SDXL Lightning. Damit sehen Bilder anders aus, und Figuren gleichen sich von Szene zu Szene weniger. Wenn du FLUX.2 Klein und Wan 2.2 in der App Atomic Chat installierst, erkennt Pixelstudio beide automatisch und nimmt FLUX zuerst.
+
 ## Was du brauchst
 
 - Windows 11
 - eine NVIDIA-Grafikkarte, am besten mit 16 GB Speicher
-- etwa 40 GB freien Platz, je nach Modellwahl
+- etwa 40 GB freien Platz, je nach Modellwahl. Mit FLUX, Wan und sprechenden Figuren wird es deutlich mehr
 - Internet für die Einrichtung
 
 Mit weniger Grafikspeicher kann es mit einem kleineren Textmodell gehen. Getestet ist das noch nicht.

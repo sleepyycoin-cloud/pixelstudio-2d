@@ -4,7 +4,14 @@ Turn an idea into a finished vertical video on your own PC. Pixelstudio writes t
 
 **[Deutsche Anleitung](README.md)** · The interface, code comments and videos are in German.
 
-> **Status: early.** Built and used on one Windows PC with a 16 GB NVIDIA card. The automatic setup for other PCs is new. Its logic is tested, but it hasn't yet been run from start to finish on a fresh Windows PC. Reports are very welcome.
+> **Status: early.** Built and used on a [Shadow Neo](#my-setup-and-the-models) cloud PC. The automatic setup for other PCs is new. Its logic is tested, but it hasn't yet been run from start to finish on a fresh Windows PC. Reports are very welcome.
+
+![Thumbnail and three scenes from a reality drama](bilder/realitaets-drama.jpg)
+![Thumbnail and three scenes from a fruit drama](bilder/frucht-drama.jpg)
+![Thumbnail and three scenes from a stick figure thriller](bilder/strichmaennchen.jpg)
+![Thumbnail and three scenes from an explainer](bilder/erklaervideo.jpg)
+
+All frames come from videos made with Pixelstudio. The people are AI-generated.
 
 ## Why this exists
 
@@ -15,6 +22,21 @@ The goal is one button: pick a style, get a video you'd be happy to post. Three 
 1. **Everything runs locally.** Your ideas, voices and videos stay on your PC.
 2. **Anyone can use it.** Your AI assistant installs it, and the studio tries to fix its own errors.
 3. **The story comes first.** Each style has its own writing rules, and finished scripts show what they lead to.
+
+## My setup and the models
+
+I run everything on a **Shadow Neo**, a rented Windows cloud PC with an NVIDIA RTX 2000 Ada (16 GB video memory) and 16 GB of RAM. That is close to the minimum. **A better setup gives better results:** more video memory lets you use larger models and speeds everything up.
+
+| Job | Model I use | Installed by the setup? |
+|---|---|---|
+| Scripts | Gemma 4 12B (Q8) | you choose a text model |
+| Voices | Qwen3-TTS 1.7B VoiceDesign (Q8) | yes |
+| Images | FLUX.2 Klein 4B (Q8) | no |
+| Images, fallback | SDXL Lightning, 4 steps | yes |
+| Talking characters | Kandinsky 6.0 Lite | optional |
+| Motion without speech | Wan 2.2 TI2V 5B (Q6) | no |
+
+The scripts for the fruit drama and the explainer shown above were written by an earlier text model. The images shown above were made with FLUX.2 Klein. The setup currently installs only SDXL Lightning, which looks different and keeps characters less consistent. If you install FLUX.2 Klein and Wan 2.2 through Atomic Chat, Pixelstudio finds and uses them.
 
 ## Setup with an AI assistant
 

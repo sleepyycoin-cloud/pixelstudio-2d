@@ -43,6 +43,8 @@ Nur das laden, was unter `fehlt` steht. Jeder Schritt darf wiederholt werden.
 
 **ComfyUI.** Eine vorhandene Installation von Comfy Desktop wird erkannt. Erkennt PyTorch die Grafikkarte nicht, den aktuellen Befehl auf der ComfyUI-Seite nachsehen und `laden comfyui --torch-index ADRESSE` wiederholen.
 
+**Bessere Bilder, freiwillig.** Die Beispielbilder im README sind mit FLUX.2 Klein entstanden. `laden bild` holt nur SDXL Lightning. Wer FLUX.2 Klein und Wan 2.2 in Atomic Chat installiert, muss nichts weiter einstellen: Das Studio findet beide unter `%APPDATA%\Atomic Chat\data\diffusion`.
+
 **Lizenzen.** Jedes Modell hat eine eigene Lizenz. Beim Paket für sprechende Figuren gilt der Ton-Teil als nicht kommerziell (CC BY-NC 4.0). Wer Geld mit Videos verdient, sollte das vorher prüfen.
 
 ## 4. Starten und testen
