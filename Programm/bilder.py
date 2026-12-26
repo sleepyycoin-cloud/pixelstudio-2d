@@ -172,9 +172,9 @@ class Bildwerk:
     def oeffnen(self,update,stop):
         if self.server and self.server[2].poll() is None:return self.server
         self.schliessen()
-        if not cl.MODEL.is_file():raise Wichtig('Das Bildmodell SDXL Lightning fehlt noch (einmalig 6,9 GB von Hugging Face).')
         try:cl.installation()
-        except ValueError as ex:raise Wichtig('ComfyUI ist auf diesem PC nicht installiert. Installiere „Comfy Desktop“ von comfy.org und klick danach auf „Nochmal“.') from ex
+        except ValueError as ex:raise Wichtig('ComfyUI fehlt noch. Sag deinem KI-Assistenten „Richte das Studio ein“ oder installiere „Comfy Desktop“ von comfy.org. Danach auf „Nochmal“ klicken.') from ex
+        if not cl.MODEL.is_file():raise Wichtig('Das Bildmodell SDXL Lightning fehlt noch (einmalig 6,9 GB von Hugging Face).')
         fehler=''
         for versuch in range(3):
             pruefe(stop)
