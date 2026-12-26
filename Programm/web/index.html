@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pixelstudio</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23f4f1ea'/><path d='M12 9l12 7-12 7z' fill='%2316171b'/></svg>">
+<link rel="stylesheet" href="/web/app.css"></head>
+<body>
+<nav id="leiste">
+  <div class="marke"><i></i>Pixelstudio</div>
+  <button data-seite="neu" class="neu">Neuer Short</button>
+  <button data-seite="short">Aktueller Short</button>
+  <button data-seite="chat">Chat</button>
+  <button data-seite="trends">Trends</button>
+  <button data-seite="shorts">Meine Shorts</button>
+  <span class="luft"></span>
+  <button data-seite="hilfe">Hilfe</button>
+  <button data-seite="einst">Einstellungen</button>
+</nav>
+<main><div id="lauf" hidden><div class="balken"><i></i></div><span></span><button class="still" data-tu="stopp">Stopp</button></div>
+<div id="fehler" hidden></div><div id="seite"></div></main>
+<div id="gross" hidden></div><div id="toast" role="status"></div>
+<input type="file" id="datei" hidden accept="image/*,video/*,.mkv,.mp3,.wav,.m4a,.ogg">
+<audio id="probe"></audio>
+<script src="/web/app.js"></script>
+</body></html>

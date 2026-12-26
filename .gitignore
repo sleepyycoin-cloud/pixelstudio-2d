@@ -1,0 +1,46 @@
+# Schlüssel und persönliche Einstellungen
+Schluessel.json
+Einstellungen.json
+Werkstatt.json
+.env*
+*.key
+*.pem
+# Umgebungen, Modelle, Engines
+.venv/
+__pycache__/
+*.pyc
+*.gguf
+*.safetensors
+*.partial
+Programm/engine/
+Programm/audio.zip
+Programm/Bildstudio/
+# Erzeugtes und persönliche Inhalte
+Programm/Shorts/
+Programm/Entwuerfe/
+Programm/Projekte/
+Programm/Folgen/
+Programm/Verlauf/
+Programm/Stimmen/
+Programm/Stimmproben/
+Programm/Bildcache/
+Programm/Testlabor/
+Programm/Protokoll/
+Programm/Fenster/
+Programm/Musik/
+Programm/Startpaket/
+Programm/Sicherung-*/
+*.mp4
+*.wav
+*.mp3
+*.lnk
+*.log
+.tmp*
+*.tmp
+Programm/Profilbild.*
+
+Programm/Blueprints/
+Programm/Modelle/
+Programm/Sicherung*/
+Programm/engine-*/
+Programm/qwen.gguf

@@ -1,0 +1,52 @@
+﻿SO FUNKTIONIERT PIXELSTUDIO
+
+
+IN DREI KLICKS ZUM SHORT
+
+• Neuer Short: Stil anklicken. Ein Thema ist freiwillig, leer lassen geht auch.
+• Short erstellen: Die KI schreibt Skript, Titel, Beschreibungen und Thumbnail-Text. FLUX oder ComfyUI macht die Bilder. Du musst nichts ausfüllen.
+• Drüberschauen und „Video erstellen“: Ändere nur, was dir nicht gefällt. Stimme, Musik, Untertitel und Schnitt kommen automatisch dazu.
+Willst du gar nicht drüberschauen, setz auf der Startseite den Haken bei „Ohne Pause bis zum fertigen Video“.
+
+DER STERN ✦
+
+Er sitzt in jedem Textfeld. Ist das Feld leer, füllt die KI es aus. Steht schon etwas drin, verbessert sie es und korrigiert Fehler. Gefällt dir das Ergebnis nicht, klick oben auf „Rückgängig“.
+
+SZENEN BEARBEITEN
+
+• Szene ansehen: zeigt nur diese eine Szene mit Stimme und Untertiteln, bevor das ganze Video entsteht.
+• Bild ändern: schreib auf Deutsch, was zu sehen sein soll, und klick „Neues Bild“. Alte Bilder findest du unter „Mehr“.
+• Eigenes Foto: Foto oder Clip wählen oder einfach auf die Szene ziehen. Dann wird genau das benutzt.
+• Mehr: Kamera, Wunsch an die KI, Geräusch, Duplizieren.
+
+EIGENE DATEIEN ZUR IDEE
+
+Auf der Startseite kannst du Fotos, Videos und Töne anhängen. Benenn die Dateien sprechend, zum Beispiel „mein hund im garten.jpg“. Die KI baut sie an passender Stelle ein.
+
+DRAMEN
+
+Frucht-Drama und Realitäts-Drama haben feste Rollen. Jede Rolle behält ihre Stimme. Namen, Stimmen und Aussehen änderst du rechts unter „Stimme und Länge“. Bei Rollen klickst du über dem Text an, wer spricht und wie er sich fühlt.
+In den Dramen wird jede Szene ein echter Clip. Das dauert ein paar Minuten pro Szene. Der Mund bewegt sich, aber nicht genau passend zum Ton. Andere Stile zeigen Bilder mit Kamerafahrt, dort hilft „Lebendig machen“.
+
+TRENDS
+
+Stil anklicken, das Studio sucht auf YouTube und schlägt dir fertige Themen vor. Das läuft ohne Konto über yt-dlp. Hast du einen kostenlosen Monid-Schlüssel, trag ihn unter Einstellungen ein.
+
+CHAT
+
+Schreib normal: „Mach Szene 3 lustiger“ oder „Gib mir eine Idee“. Der Chat ändert den offenen Short direkt oder macht aus einer Idee einen neuen.
+
+FERTIGE VIDEOS
+
+Jedes Video bekommt auf dem Desktop unter „Pixelstudio Exporte“ einen eigenen Ordner. Oben liegen Final.mp4, Thumbnail.png und die Texte für TikTok und YouTube. Alles andere liegt im Unterordner „Projekt“.
+
+EIGENE MUSIK
+
+Leg MP3s in Programm\Musik\Eigene. Das Studio nimmt dann zufällig eine davon.
+
+WENN ES HAKT
+
+• Kleine Fehler behebt das Studio selbst: neuer Versuch, weniger Speicher, Ersatzweg.
+• Kommt doch eine Meldung, steht dabei, was zu tun ist. „Nochmal“ macht an der gleichen Stelle weiter.
+• Der erste Start der Text-KI dauert ein bis drei Minuten.
+• Prüf Fakten vor dem Hochladen. Auch eine KI, die nachdenkt, kann falschliegen.

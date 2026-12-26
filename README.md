@@ -1,0 +1,169 @@
+# Pixelstudio 2D
+
+**Ein kostenloses Programm, das aus deiner Idee ein fertiges Kurzvideo macht. Komplett auf deinem eigenen PC.**
+
+[English version](README.en.md)
+
+Ich stelle dieses Programm kostenlos und mit offenem Code zur Verfügung. Du kannst es herunterladen, benutzen, umbauen und weitergeben. Es gibt kein Abo, keine Wasserzeichen und kein Konto, das du anlegen musst.
+
+Du wählst einen Stil und schreibst ein Thema dazu, oder du lässt das Feld leer. Pixelstudio schreibt das Skript, nimmt die Stimmen auf, macht die Bilder, lässt Figuren sprechen und schneidet alles zusammen. Am Ende liegt ein Hochkant-Video auf deinem Desktop, dazu ein Thumbnail und die Texte für TikTok und YouTube.
+
+> **Stand: früh.** Ich habe das Programm auf einem Windows-PC mit 16-GB-Grafikkarte von NVIDIA gebaut und benutzt. Die automatische Einrichtung für andere PCs ist neu und lief noch nicht auf einem frischen Windows-PC komplett durch. Wenn bei dir etwas hakt, schreib bitte ein [Issue](../../issues).
+
+## Inhalt
+
+- [Warum ich das mache](#warum-ich-das-mache)
+- [Was das Programm kann](#was-das-programm-kann)
+- [Was du brauchst](#was-du-brauchst)
+- [Einrichten mit Claude](#einrichten-mit-claude)
+- [Dein erstes Video](#dein-erstes-video)
+- [So holst du mehr heraus](#so-holst-du-mehr-heraus)
+- [Was im Hintergrund passiert](#was-im-hintergrund-passiert)
+- [Wenn etwas klemmt](#wenn-etwas-klemmt)
+- [Häufige Fragen](#häufige-fragen)
+- [Mitmachen](#mitmachen)
+
+## Warum ich das mache
+
+Gute offene KI-Modelle für Text, Stimme, Bild und Video gibt es längst. Sie zusammen zu benutzen, ist aber kompliziert. Viele Werkzeuge können nur einen Schritt, kosten jeden Monat Geld oder klingen auf Deutsch schlecht.
+
+Mein Ziel ist ein einziger Knopf: Stil wählen und ein Video bekommen, das du gern postest. Dafür habe ich drei Regeln:
+
+1. **Alles läuft lokal.** Deine Ideen, Stimmen und Videos bleiben auf deinem PC.
+2. **Jeder kann es benutzen.** Du musst weder programmieren noch schneiden können. Ein KI-Assistent richtet alles ein, und das Studio versucht Fehler selbst zu beheben.
+3. **Die Geschichte zählt zuerst.** Schöne Bilder retten kein langweiliges Skript. Deshalb hat jeder Stil eigene Schreibregeln und ein fertig geschriebenes Drehbuch als Beispiel.
+
+## Was das Programm kann
+
+| Schritt | Was du bekommst |
+|---|---|
+| Skript | Einstieg, Handlung und Schluss, passend zum Stil |
+| Stimmen | sechs deutsche Stimmen, jede Rolle behält ihre eigene |
+| Bilder | ein Bild pro Szene, mit gleichbleibenden Figuren |
+| Bewegung | in den Dramen sprechen die Figuren, sonst fährt die Kamera durchs Bild |
+| Ton | Musik und Geräusche, automatisch gemischt |
+| Schnitt | Untertitel, Übergänge und ein Follow-Knopf am Ende |
+| Veröffentlichen | Thumbnail, Titel, Beschreibungen und Hashtags |
+
+**Diese Stile sind dabei:**
+
+- **Erklärvideo:** eine Alltagsfrage, einfach beantwortet. Mitgeliefertes Beispiel: „Warum hat das Flugzeugfenster ein Loch?“
+- **Strichmännchen:** ein kurzer Thriller, in dem du die Hauptfigur bist. Beispiel: „Du wirst angerufen. Von deiner eigenen Nummer.“
+- **Frucht-Drama:** eine Seifenoper mit Fruchtfiguren. Beispiel: „Der zweite Teller in der Spüle“
+- **Realitäts-Drama:** zwei Menschen, ein Geheimnis, eine Wendung. Beispiel: „Wer schläft da, Ben?“
+
+## Was du brauchst
+
+- Windows 11
+- eine NVIDIA-Grafikkarte, am besten mit 16 GB Speicher
+- etwa 40 GB freien Platz, je nach Modellwahl
+- Internet für die Einrichtung
+
+Mit weniger Grafikspeicher kann es mit einem kleineren Textmodell gehen. Getestet ist das noch nicht.
+
+## Einrichten mit Claude
+
+Das Paket ist absichtlich leer. Es enthält keine Modelle, keine Schlüssel und keine persönlichen Einstellungen. Dein KI-Assistent lädt herunter, was zu deinem PC passt.
+
+1. Klick oben auf dieser Seite auf **Code** und dann auf **Download ZIP**.
+2. Entpack die ZIP-Datei, zum Beispiel auf den Desktop.
+3. Öffne den Ordner in einem Assistenten, der auf deinem PC Befehle ausführen darf, zum Beispiel in Claude Code. Die ZIP nur in einen normalen Chat zu ziehen, reicht nicht.
+4. Schreib:
+
+   ```
+   Richte Pixelstudio für mich ein.
+   ```
+
+Der Assistent liest [CLAUDE.md](CLAUDE.md), prüft deinen PC und schlägt dir ein passendes Textmodell vor. Vor jedem großen Download soll er dich fragen. Je nach Internetleitung dauert das Laden eine Weile. Bricht es ab, geht es beim nächsten Versuch weiter.
+
+Du willst alles selbst machen? Dann folge Schritt für Schritt [EINRICHTEN.md](EINRICHTEN.md).
+
+## Dein erstes Video
+
+1. Doppelklick auf `ZENTRALE.cmd`. Das Studio öffnet sich in einem eigenen Fenster.
+2. Wähl einen Stil. Zum Testen ist das Erklärvideo am einfachsten.
+3. Lass das Thema leer. Dann nimmt das Studio das mitgelieferte Drehbuch.
+4. Klick auf **Short erstellen**. Nach und nach erscheinen Skript und Bilder.
+5. Schau die Szenen durch und ändere, was dir nicht gefällt.
+6. Klick auf **Video erstellen**.
+
+Das Ergebnis liegt auf dem Desktop im Ordner `Pixelstudio Exporte`. Jedes Video hat dort einen eigenen Ordner mit `Final.mp4`, `Thumbnail.png` und den Texten zum Posten.
+
+## So holst du mehr heraus
+
+- **Gib ein konkretes Thema.** „Eine Zitrone erbt ein Hotel und verdächtigt ihre Schwester“ ergibt mehr als „Drama mit Zitrone“.
+- **Nutz den Stern ✦.** Er steckt in jedem Textfeld. Leere Felder füllt er aus, vorhandene Texte verbessert er.
+- **Schau dir einzelne Szenen an.** „Szene ansehen“ zeigt eine Szene mit Ton, bevor das ganze Video entsteht.
+- **Tausch schwache Bilder aus.** Beschreib auf Deutsch, was zu sehen sein soll, und klick auf „Neues Bild“. Eigene Fotos und Clips kannst du auf die Szene ziehen.
+- **Red mit dem Chat.** „Mach Szene 3 lustiger“ ändert den offenen Short direkt.
+- **Nimm eigene Musik.** Leg MP3s in den Ordner `Programm\Musik\Eigene`. Achte darauf, dass du sie benutzen darfst.
+- **Lass es allein laufen.** Mit „Ohne Pause bis zum fertigen Video“ arbeitet das Studio ohne Rückfrage durch.
+
+## Was im Hintergrund passiert
+
+Vier Arten von KI-Modellen arbeiten nacheinander: eins für Text, eins für Stimmen, eins für Bilder und eins für sprechende Figuren. Zusammen passen sie nicht auf eine normale Grafikkarte. Das Studio lädt sie deshalb einzeln, räumt sie wieder weg und macht mit dem nächsten weiter.
+
+Lange Sätze teilt es in kurze Aufnahmen, weil Figuren in langen Clips ihr Aussehen verlieren. Danach vergleicht es jeden Sprechclip mit dem Startbild. Weicht er zu stark ab, wird er neu gemacht.
+
+Vor dem Schnitt sucht das Studio nach schwarzen, eingefrorenen oder zu kurzen Clips und versucht, sie zu ersetzen. Offene Aufträge bleiben auch nach einem Neustart erhalten.
+
+<details>
+<summary>Aufbau für Entwickler</summary>
+
+| Datei in `Programm/` | Aufgabe |
+|---|---|
+| `einrichten.py` | prüft den PC und lädt, was fehlt |
+| `zentrale.py` | lokaler Server, Warteschlange, Ablauf |
+| `autor.py`, `drehbuecher.py`, `stile.py` | Skripte, fertige Drehbücher, Stile |
+| `ki.py` | Textmodell |
+| `bilder.py`, `flux.py`, `comfy_lokal.py` | Bilder |
+| `ton.py`, `sprechen.py` | Stimmen, Musik, Geräusche, Sprechclips |
+| `film.py`, `follow.py` | Schnitt, Untertitel, Follow-Knopf |
+| `web/` | Oberfläche |
+
+Die Tests brauchen weder Grafikkarte noch Modelle:
+
+```
+pip install -r Programm/requirements.txt
+python Programm/tests/test_ablauf.py
+```
+
+</details>
+
+## Wenn etwas klemmt
+
+- **Eine Meldung erscheint:** Dort steht meist, was zu tun ist. „Nochmal“ macht an derselben Stelle weiter.
+- **Zu wenig Speicher:** Schließ Spiele und andere große Programme oder nimm ein kleineres Textmodell.
+- **Etwas fehlt:** Bitte deinen Assistenten, `einrichten.py pruefen` auszuführen. Das zeigt genau, was noch nicht da ist.
+- **Nichts hilft:** Schreib ein [Issue](../../issues) mit der Meldung, deiner Grafikkarte und dem Stil. Schick keine Passwörter oder Schlüssel mit.
+
+## Häufige Fragen
+
+**Kostet das wirklich nichts?**
+Das Programm ist kostenlos, und die Videos entstehen auf deinem PC. Für den KI-Assistenten beim Einrichten brauchst du eventuell ein eigenes Abo. Von Hand geht es auch ohne.
+
+**Werden meine Daten irgendwohin geschickt?**
+Skripte, Bilder, Stimmen und Videos entstehen lokal. Ins Internet geht das Studio für die Modell-Downloads und für die Trend-Suche auf YouTube, wenn du sie benutzt.
+
+**Darf ich mit den Videos Geld verdienen?**
+Mein Code erlaubt das. Die Modelle haben aber eigene Lizenzen. Beim Paket für sprechende Figuren gilt der Ton-Teil als nicht kommerziell. Prüf das vorher, Hinweise stehen in [THIRD_PARTY.md](THIRD_PARTY.md).
+
+**Gehen auch andere Sprachen?**
+Oberfläche, Stimmen und Schreibregeln sind im Moment auf Deutsch.
+
+**Muss ich die Videos kennzeichnen?**
+Viele Plattformen verlangen das bei realistischen KI-Videos. Prüf außerdem Fakten vor dem Posten und ahm keine echten Personen nach.
+
+## Mitmachen
+
+Fehlerberichte, neue Stile, Tests auf anderen Grafikkarten und Übersetzungen helfen am meisten. Wie das geht, steht in [CONTRIBUTING.md](CONTRIBUTING.md). Ein neuer Stil braucht nur einen Eintrag in `Programm/stile.py` und ein Drehbuch in `Programm/drehbuecher.py`.
+
+Wenn dir das Programm gefällt, lass einen Stern da und zeig, was du damit gemacht hast.
+
+## Wie es entstanden ist
+
+Ich leite und teste das Projekt und baue es mit KI-Assistenten (Claude und OpenAI Codex). Sie haben den Großteil des Codes geschrieben.
+
+## Lizenz
+
+Der eigene Code steht unter der [MIT-Lizenz](LICENSE). Du darfst ihn benutzen, verändern und weitergeben, solange der Lizenztext dabei bleibt. Schriften und mitgelieferte Bausteine behalten ihre eigenen Lizenzen, siehe [THIRD_PARTY.md](THIRD_PARTY.md).
