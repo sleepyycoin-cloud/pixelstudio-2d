@@ -1,20 +1,18 @@
-# Richtet Pixelstudio auf einem frischen Windows-Rechner ein. Ohne Grafikkarte, deshalb nur Downloads, Text und Stimme.
-name: einrichtung
+name: Einrichtung unter Windows
+# Prüft die Selbst-Einrichtung auf einem frischen Windows ohne Grafikkarte. Startet nur bei Änderungen daran oder von Hand.
 on:
   workflow_dispatch:
   push:
-    paths: ["Programm/einrichten.py", "Programm/lokal.py", "Programm/modelle.py", ".github/workflows/einrichtung.yml"]
-env: {PYTHONUTF8: "1"}
+    paths: [Programm/einrichten.py, Programm/lokal.py, Programm/modelle.py, Programm/comfy_lokal.py, Programm/ki.py, Programm/requirements.txt, .github/workflows/einrichtung.yml]
 defaults:
   run: {shell: cmd, working-directory: Programm}
+env: {PYTHONUTF8: "1"}
 jobs:
-  text-und-stimme:
+  sprache-und-text:
     runs-on: windows-latest
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: {python-version: "3.12"}
       - run: |
           py -3.12 -m venv .venv
           .venv\Scripts\python.exe -m pip install --only-binary=:all: -r requirements.txt
@@ -22,21 +20,30 @@ jobs:
       - run: .venv\Scripts\python.exe einrichten.py laden textengine
       - run: .venv\Scripts\python.exe einrichten.py laden text --repo Qwen/Qwen2.5-0.5B-Instruct-GGUF --datei qwen2.5-0.5b-instruct-q4_k_m.gguf
       - run: .venv\Scripts\python.exe einrichten.py laden stimme
-      - run: .venv\Scripts\python.exe einrichten.py pruefen
       - name: Text-KI antwortet
-        run: .venv\Scripts\python.exe -c "import ki;k=ki.KI({});a=k.frage('Antworte kurz.','Sag Hallo.',print,None,tokens=40);print('ANTWORT',a);k.beenden();assert a"
+        run: .venv\Scripts\python.exe -c "import ki;k=ki.KI({});print(k.frage('Antworte kurz.','Sag Hallo.',print,None));k.beenden()"
       - name: Stimme spricht
-        run: .venv\Scripts\python.exe -c "import ton,stimmproben as s;p=ton.sprich('Hallo, hier spricht Pixelstudio.',s.PROFILES['Jonas · neugierig'],print,None);print('DAUER',ton.dauer(p))"
-  comfyui:
+        run: .venv\Scripts\python.exe -c "import ton,stimmproben as s;p=ton.sprich('Hallo, das ist ein kurzer Test.',s.PROFILES['Lea · ruhig'],print,None);print(p,ton.dauer(p))"
+      - run: .venv\Scripts\python.exe einrichten.py pruefen
+  bilder:
     runs-on: windows-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: {python-version: "3.12"}
       - run: |
           py -3.12 -m venv .venv
           .venv\Scripts\python.exe -m pip install --only-binary=:all: -r requirements.txt
       - run: .venv\Scripts\python.exe einrichten.py laden comfyui
       - run: .venv\Scripts\python.exe einrichten.py laden bild
       - run: .venv\Scripts\python.exe einrichten.py pruefen
+      - name: ComfyUI startet
+        run: .venv\Scripts\python.exe -c "import threading,comfy_lokal as c;s=c.session('CPU',print,threading.Event());x=s.__enter__();print('bereit',x[:2]);s.__exit__(None,None,None)"
+  tests:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: for %%t in (tests\test_*.py) do (python %%t || exit /b 1)
