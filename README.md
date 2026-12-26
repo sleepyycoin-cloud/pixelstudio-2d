@@ -49,7 +49,6 @@ Danach siehst du jede Szene und kannst Text und Bild ändern.
 - [Dein erstes Video](#dein-erstes-video)
 - [So holst du mehr heraus](#so-holst-du-mehr-heraus)
 - [Erweitern und verbessern mit Claude](#erweitern-und-verbessern-mit-claude)
-- [Erweitern und verbessern](#erweitern-und-verbessern)
 - [Was im Hintergrund passiert](#was-im-hintergrund-passiert)
 - [Wenn etwas klemmt](#wenn-etwas-klemmt)
 - [Häufige Fragen](#häufige-fragen)
@@ -185,26 +184,6 @@ Claude findet in [CLAUDE.md](CLAUDE.md), wie das Programm aufgebaut ist und wie 
 - Bitte Claude am Ende, die Tests laufen zu lassen.
 
 Ist etwas Gutes dabei herausgekommen? Dann teil es als Pull Request, damit alle etwas davon haben. Auch dabei kann Claude dir helfen.
-
-## Erweitern und verbessern
-
-Dir fehlt etwas, oder du willst etwas besser machen? **Beauftrag einfach deinen Claude damit.** Öffne den Pixelstudio-Ordner in Claude Code und schreib in normalen Worten, was du haben willst. Programmieren musst du dafür nicht können.
-
-Zum Beispiel:
-
-```
-Bau einen neuen Stil für Gruselgeschichten im Wald ein.
-```
-
-```
-Mach die Untertitel größer und gelb.
-```
-
-```
-Ich habe eine Grafikkarte mit 24 GB. Such mir ein stärkeres Textmodell und richte es ein.
-```
-
-Claude findet in [CLAUDE.md](CLAUDE.md), wie das Programm aufgebaut ist und wie man es testet. Mach vorher eine Kopie vom Ordner, dann kannst du jederzeit zurück. Ist etwas Gutes dabei herausgekommen, teil es gern über einen [Pull Request](../../pulls).
 
 ## Was im Hintergrund passiert
 

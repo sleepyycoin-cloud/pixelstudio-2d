@@ -11,8 +11,6 @@ Der Nutzer hat dir diesen Ordner gegeben, damit du Pixelstudio 2D auf seinem Win
 
 ## Am Code arbeiten
 
-Nutzer dürfen dich bitten, das Programm zu erweitern oder zu verbessern. Ändere nur, was dafür nötig ist, lass danach die Tests laufen und sag ehrlich, was du nicht prüfen konntest.
-
 - `Programm/zentrale.py` ist der lokale Server mit Warteschlange. Weitere Dateien stehen in der Tabelle im README.
 - Will der Nutzer etwas erweitern oder verbessern, setz es direkt um. Frag nur nach, wenn sein Wunsch mehrere Lösungen zulässt, die sich deutlich unterscheiden.
 - Ändere nur, was für den Auftrag nötig ist, und lass danach alle Tests laufen. Sag ehrlich, was du nicht testen konntest.
