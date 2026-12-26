@@ -49,6 +49,7 @@ Danach siehst du jede Szene und kannst Text und Bild ändern.
 - [Dein erstes Video](#dein-erstes-video)
 - [So holst du mehr heraus](#so-holst-du-mehr-heraus)
 - [Erweitern und verbessern mit Claude](#erweitern-und-verbessern-mit-claude)
+- [Erweitern und verbessern](#erweitern-und-verbessern)
 - [Was im Hintergrund passiert](#was-im-hintergrund-passiert)
 - [Wenn etwas klemmt](#wenn-etwas-klemmt)
 - [Häufige Fragen](#häufige-fragen)
@@ -102,7 +103,13 @@ Diese Modelle benutze ich:
 
 Die Skripte der Beispiele „Neunzehn Euro“ und „Brot im Kühlschrank“ stammen noch von einem früheren Textmodell.
 
-**Wichtig für den Vergleich:** Die Bilder oben sind mit FLUX.2 Klein entstanden. Die automatische Einrichtung lädt bisher nur SDXL Lightning. Damit sehen Bilder anders aus, und Figuren gleichen sich von Szene zu Szene weniger. Wenn du FLUX.2 Klein und Wan 2.2 in der App Atomic Chat installierst, erkennt Pixelstudio beide automatisch und nimmt FLUX zuerst.
+**Wichtig für den Vergleich:** Die Bilder oben sind mit FLUX.2 Klein entstanden. Die automatische Einrichtung lädt bisher nur SDXL Lightning. Damit sehen Bilder anders aus, und Figuren gleichen sich von Szene zu Szene weniger.
+
+**So bekommst du FLUX und Wan dazu:** Installier die App Atomic Chat und lade dort FLUX.2 Klein und Wan 2.2. Pixelstudio erkennt beide automatisch und nimmt für Bilder dann zuerst FLUX. Du kannst auch deinen Claude darum bitten:
+
+```
+Hilf mir, FLUX.2 Klein und Wan 2.2 über Atomic Chat für Pixelstudio einzurichten.
+```
 
 ## Was du brauchst
 
@@ -178,6 +185,26 @@ Claude findet in [CLAUDE.md](CLAUDE.md), wie das Programm aufgebaut ist und wie 
 - Bitte Claude am Ende, die Tests laufen zu lassen.
 
 Ist etwas Gutes dabei herausgekommen? Dann teil es als Pull Request, damit alle etwas davon haben. Auch dabei kann Claude dir helfen.
+
+## Erweitern und verbessern
+
+Dir fehlt etwas, oder du willst etwas besser machen? **Beauftrag einfach deinen Claude damit.** Öffne den Pixelstudio-Ordner in Claude Code und schreib in normalen Worten, was du haben willst. Programmieren musst du dafür nicht können.
+
+Zum Beispiel:
+
+```
+Bau einen neuen Stil für Gruselgeschichten im Wald ein.
+```
+
+```
+Mach die Untertitel größer und gelb.
+```
+
+```
+Ich habe eine Grafikkarte mit 24 GB. Such mir ein stärkeres Textmodell und richte es ein.
+```
+
+Claude findet in [CLAUDE.md](CLAUDE.md), wie das Programm aufgebaut ist und wie man es testet. Mach vorher eine Kopie vom Ordner, dann kannst du jederzeit zurück. Ist etwas Gutes dabei herausgekommen, teil es gern über einen [Pull Request](../../pulls).
 
 ## Was im Hintergrund passiert
 
