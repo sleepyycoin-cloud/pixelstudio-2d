@@ -48,6 +48,7 @@ Danach siehst du jede Szene und kannst Text und Bild ändern.
 - [Einrichten mit Claude](#einrichten-mit-claude)
 - [Dein erstes Video](#dein-erstes-video)
 - [So holst du mehr heraus](#so-holst-du-mehr-heraus)
+- [Erweitern und verbessern mit Claude](#erweitern-und-verbessern-mit-claude)
 - [Was im Hintergrund passiert](#was-im-hintergrund-passiert)
 - [Wenn etwas klemmt](#wenn-etwas-klemmt)
 - [Häufige Fragen](#häufige-fragen)
@@ -149,6 +150,34 @@ Das Ergebnis liegt auf dem Desktop im Ordner `Pixelstudio Exporte`. Jedes Video 
 - **Red mit dem Chat.** „Mach Szene 3 lustiger“ ändert den offenen Short direkt.
 - **Nimm eigene Musik.** Leg MP3s in den Ordner `Programm\Musik\Eigene`. Achte darauf, dass du sie benutzen darfst.
 - **Lass es allein laufen.** Mit „Ohne Pause bis zum fertigen Video“ arbeitet das Studio ohne Rückfrage durch.
+
+## Erweitern und verbessern mit Claude
+
+Dir fehlt etwas oder du willst etwas besser haben? **Beauftrag einfach deinen Claude damit.** Du musst nicht programmieren können. Öffne den Pixelstudio-Ordner in Claude Code und schreib in normalen Worten, was du willst, zum Beispiel:
+
+```
+Bau einen neuen Stil ein: kurze Weltraum-Geschichten mit ruhiger Erzählstimme.
+```
+
+```
+Mach die Untertitel größer und gelb.
+```
+
+```
+Ich habe eine Grafikkarte mit 24 GB. Such ein stärkeres Textmodell und richte es ein.
+```
+
+```
+Beim Erstellen kommt diese Fehlermeldung: … Finde die Ursache und behebe sie.
+```
+
+Claude findet in [CLAUDE.md](CLAUDE.md), wie das Programm aufgebaut ist und wie man es testet. Drei Tipps dazu:
+
+- Kopier den Ordner vor größeren Umbauten, dann kannst du immer zurück.
+- Gib einen Auftrag nach dem anderen und schau dir danach ein Testvideo an.
+- Bitte Claude am Ende, die Tests laufen zu lassen.
+
+Ist etwas Gutes dabei herausgekommen? Dann teil es als Pull Request, damit alle etwas davon haben. Auch dabei kann Claude dir helfen.
 
 ## Was im Hintergrund passiert
 

@@ -74,6 +74,10 @@ The result is in `Desktop\Pixelstudio Exporte`: `Final.mp4`, `Thumbnail.png`, an
 
 To add your own, write one entry in `Programm/stile.py` and one script in `Programm/drehbuecher.py`.
 
+## Extend it with Claude
+
+Missing something? **Just ask your Claude to build it.** Open the folder in Claude Code and describe what you want in plain words, for example "Add a style for short space stories" or "Make the subtitles bigger and yellow." [CLAUDE.md](CLAUDE.md) explains how the code is organized and tested. Copy the folder before larger changes, and share good results as a pull request.
+
 ## How it works
 
 Text, image, speech and video models don't fit on one graphics card together, so the studio loads them one after another. Long lines are split into short takes. Each talking clip is compared with its start image and redone if the character has changed. The queue survives a restart.

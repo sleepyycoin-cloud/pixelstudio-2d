@@ -12,5 +12,8 @@ Der Nutzer hat dir diesen Ordner gegeben, damit du Pixelstudio 2D auf seinem Win
 ## Am Code arbeiten
 
 - `Programm/zentrale.py` ist der lokale Server mit Warteschlange. Weitere Dateien stehen in der Tabelle im README.
+- Will der Nutzer etwas erweitern oder verbessern, setz es direkt um. Frag nur nach, wenn sein Wunsch mehrere Lösungen zulässt, die sich deutlich unterscheiden.
+- Ändere nur, was für den Auftrag nötig ist, und lass danach alle Tests laufen. Sag ehrlich, was du nicht testen konntest.
+- Rendere kein ganzes Video ungefragt. Biete lieber eine einzelne Szene als Probe an.
 - Tests: jede Datei in `Programm/tests` einzeln mit Python starten. Sie brauchen weder Grafikkarte noch Modelle.
 - Ein neuer Stil besteht aus einem Eintrag in `Programm/stile.py` und einem Drehbuch in `Programm/drehbuecher.py`.
